@@ -232,12 +232,6 @@
            "url": "https://fragment-of-japan.blogspot.com/2026/10/goby-tempura.html"
           },
           {
-           "id": "kohada",
-           "romaji": "Kohada",
-           "ja": "コハダ",
-           "url": "https://fragment-of-japan.blogspot.com/2026/10/kohada-tempura.html"
-          },
-          {
            "id": "shirauonokakiage",
            "romaji": "Shira-uo (Kakiage)",
            "ja": "白魚（かき揚げ）",
@@ -365,12 +359,6 @@
            "romaji": "Tori-niku",
            "ja": "鶏肉（鶏もも・ささみ）",
            "url": "https://fragment-of-japan.blogspot.com/2026/10/chicken-tempura.html"
-          },
-          {
-           "id": "toriten",
-           "romaji": "Tori-ten",
-           "ja": "とり天",
-           "url": "https://fragment-of-japan.blogspot.com/2026/10/tori-ten-tempura.html"
           }
          ]
         },
@@ -528,12 +516,6 @@
            "url": "https://fragment-of-japan.blogspot.com/2026/10/garland-chrysanthemum-tempura.html"
           },
           {
-           "id": "mitsuba",
-           "romaji": "Mitsuba",
-           "ja": "三つ葉",
-           "url": "https://fragment-of-japan.blogspot.com/2026/10/mitsuba-tempura.html"
-          },
-          {
            "id": "myoga",
            "romaji": "Myōga",
            "ja": "みょうが",
@@ -619,12 +601,6 @@
            "romaji": "Kuri",
            "ja": "栗",
            "url": "https://fragment-of-japan.blogspot.com/2026/10/chestnut-tempura.html"
-          },
-          {
-           "id": "ichijiku",
-           "romaji": "Ichijiku",
-           "ja": "いちじく",
-           "url": "https://fragment-of-japan.blogspot.com/2026/10/fig-tempura.html"
           }
          ]
         }
