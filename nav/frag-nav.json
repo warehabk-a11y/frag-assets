@@ -37,6 +37,36 @@
            "url": "https://fragment-of-japan.blogspot.com/2026/11/whitespotted-conger-sushi.html"
           },
           {
+           "id": "ika-nigiri",
+           "romaji": "Ika",
+           "ja": "イカ",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/squid-sushi.html"
+          },
+          {
+           "id": "ebi-nigiri",
+           "romaji": "Ebi",
+           "ja": "エビ",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/shrimp-sushi.html"
+          },
+          {
+           "id": "samon-nigiri",
+           "romaji": "Sāmon",
+           "ja": "サーモン",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/salmon-sushi.html"
+          },
+          {
+           "id": "tamago-nigiri",
+           "romaji": "Tamago",
+           "ja": "玉子",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/rolled-omelet-sushi.html"
+          },
+          {
+           "id": "hotate-nigiri",
+           "romaji": "Hotate",
+           "ja": "ホタテ",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/scallop-sushi.html"
+          },
+          {
            "id": "tai-nigiri",
            "romaji": "Tai",
            "ja": "タイ",
@@ -49,10 +79,34 @@
            "url": "https://fragment-of-japan.blogspot.com/2026/11/japanese-amberjack-sushi.html"
           },
           {
+           "id": "tako-nigiri",
+           "romaji": "Tako",
+           "ja": "タコ",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/octopus-sushi.html"
+          },
+          {
+           "id": "saba-nigiri",
+           "romaji": "Saba",
+           "ja": "サバ",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/mackerel-sushi.html"
+          },
+          {
+           "id": "aji-nigiri",
+           "romaji": "Aji",
+           "ja": "アジ",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/horse-mackerel-sushi.html"
+          },
+          {
            "id": "kohada-nigiri",
            "romaji": "Kohada",
            "ja": "コハダ",
            "url": "https://fragment-of-japan.blogspot.com/2026/11/dotted-gizzard-shad-sushi.html"
+          },
+          {
+           "id": "hirame-nigiri",
+           "romaji": "Hirame",
+           "ja": "ヒラメ",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/olive-flounder-sushi.html"
           }
          ]
         },
