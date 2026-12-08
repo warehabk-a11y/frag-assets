@@ -137,6 +137,61 @@
            "romaji": "Hamo",
            "ja": "ハモ",
            "url": "https://fragment-of-japan.blogspot.com/2026/12/daggertooth-pike-conger-sushi.html"
+          },
+          {
+           "id": "nishin-nigiri",
+           "romaji": "Nishin",
+           "ja": "ニシン",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/pacific-herring-sushi.html"
+          },
+          {
+           "id": "hoya-nigiri",
+           "romaji": "Hoya",
+           "ja": "ホヤ",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/sea-squirt-sushi.html"
+          },
+          {
+           "id": "kawahagi-nigiri",
+           "romaji": "Kawahagi",
+           "ja": "カワハギ",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/threadsail-filefish-sushi.html"
+          },
+          {
+           "id": "baigai-nigiri",
+           "romaji": "Bai-gai",
+           "ja": "バイ貝",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/whelk-sushi.html"
+          },
+          {
+           "id": "tairagi-nigiri",
+           "romaji": "Tairagi",
+           "ja": "タイラギ",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/penshell-sushi.html"
+          },
+          {
+           "id": "fugu-nigiri",
+           "romaji": "Fugu",
+           "ja": "フグ",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/fugu-sushi.html"
+          },
+          {
+           "id": "tachiuo-nigiri",
+           "romaji": "Tachiuo",
+           "ja": "タチウオ",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/cutlassfish-sushi.html"
+          }
+         ]
+        },
+        {
+         "id": "gunkan",
+         "en": "Gunkan",
+         "ja": "軍艦",
+         "items": [
+          {
+           "id": "ikura-gunkan",
+           "romaji": "Ikura",
+           "ja": "いくら",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/salmon-roe-sushi.html"
           }
          ]
         },
@@ -157,6 +212,13 @@
            "romaji": "Shōten-zushi",
            "ja": "聖天ずし",
            "url": "https://fragment-of-japan.blogspot.com/2026/10/shoten-zushi-sushi.html",
+           "x": true
+          },
+          {
+           "id": "ikura-gunkan",
+           "romaji": "Ikura",
+           "ja": "いくら",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/salmon-roe-sushi.html",
            "x": true
           }
          ]
