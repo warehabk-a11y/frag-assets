@@ -179,6 +179,72 @@
            "romaji": "Tachiuo",
            "ja": "タチウオ",
            "url": "https://fragment-of-japan.blogspot.com/2026/12/cutlassfish-sushi.html"
+          },
+          {
+           "id": "shimazushi",
+           "romaji": "Shima-zushi",
+           "ja": "島寿司",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/shima-zushi-sushi.html"
+          },
+          {
+           "id": "daitozushi",
+           "romaji": "Daitō-zushi",
+           "ja": "大東寿司",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/daito-zushi-sushi.html"
+          },
+          {
+           "id": "inakazushi",
+           "romaji": "Inaka-zushi",
+           "ja": "田舎寿司",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/inaka-zushi-sushi.html"
+          },
+          {
+           "id": "mamakarizushi",
+           "romaji": "Mamakari-zushi",
+           "ja": "ままかりずし",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/mamakari-zushi-sushi.html"
+          },
+          {
+           "id": "okatazushi",
+           "romaji": "Okata-zushi",
+           "ja": "お方ずし",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/okata-zushi-sushi.html"
+          },
+          {
+           "id": "azuma",
+           "romaji": "Azuma",
+           "ja": "あずま",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/azuma-sushi.html"
+          },
+          {
+           "id": "izumiya",
+           "romaji": "Izumiya",
+           "ja": "いずみや",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/izumiya-sushi.html"
+          },
+          {
+           "id": "kibinago-no-hokaburi",
+           "romaji": "Kibinago-no-hōkaburi",
+           "ja": "きびなごのほおかぶり",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/kibinago-no-hokaburi-sushi.html"
+          },
+          {
+           "id": "unohanakizushi",
+           "romaji": "Unohana-kizushi",
+           "ja": "うの花きずし",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/unohana-kizushi-sushi.html"
+          },
+          {
+           "id": "herazushi",
+           "romaji": "Hera-zushi",
+           "ja": "へらずし",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/hera-zushi-sushi.html"
+          },
+          {
+           "id": "chadaizushi",
+           "romaji": "Chadai-zushi",
+           "ja": "茶台ずし",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/chadai-zushi-sushi.html"
           }
          ]
         },
@@ -188,10 +254,28 @@
          "ja": "軍艦",
          "items": [
           {
+           "id": "gunkanmaki",
+           "romaji": "Gunkan-maki",
+           "ja": "軍艦巻き",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/gunkan-maki-sushi.html"
+          },
+          {
            "id": "ikura-gunkan",
            "romaji": "Ikura",
            "ja": "いくら",
            "url": "https://fragment-of-japan.blogspot.com/2026/12/salmon-roe-sushi.html"
+          },
+          {
+           "id": "uni-gunkan",
+           "romaji": "Uni",
+           "ja": "うに",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/sea-urchin-sushi.html"
+          },
+          {
+           "id": "natto-gunkan",
+           "romaji": "Nattō",
+           "ja": "納豆",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/natto-sushi.html"
           }
          ]
         },
@@ -200,6 +284,48 @@
          "en": "Rolled",
          "ja": "巻物",
          "items": [
+          {
+           "id": "makizushi",
+           "romaji": "Maki-zushi",
+           "ja": "巻き寿司",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/maki-zushi-sushi.html"
+          },
+          {
+           "id": "futomaki-matsurizushi",
+           "romaji": "Futomaki-matsuri-zushi",
+           "ja": "太巻き祭りずし",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/futomaki-matsuri-zushi-sushi.html"
+          },
+          {
+           "id": "ehomaki",
+           "romaji": "Ehōmaki",
+           "ja": "恵方巻",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/ehomaki-sushi.html"
+          },
+          {
+           "id": "kobuzushi",
+           "romaji": "Kobu-zushi",
+           "ja": "こぶずし",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/kobu-zushi-sushi.html"
+          },
+          {
+           "id": "nankan-age-makizushi",
+           "romaji": "Nankan-age-maki-zushi",
+           "ja": "南関あげ巻き寿司",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/nankan-age-maki-zushi-sushi.html"
+          },
+          {
+           "id": "hatagonbozushi",
+           "romaji": "Hata-gonbo-zushi",
+           "ja": "はたごんぼずし",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/hata-gonbo-zushi-sushi.html"
+          },
+          {
+           "id": "wakamezushi",
+           "romaji": "Wakame-zushi",
+           "ja": "わかめずし",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/wakame-zushi-sushi.html"
+          },
           {
            "id": "sukerokuzushi",
            "romaji": "Sukeroku-zushi",
@@ -219,6 +345,20 @@
            "romaji": "Ikura",
            "ja": "いくら",
            "url": "https://fragment-of-japan.blogspot.com/2026/12/salmon-roe-sushi.html",
+           "x": true
+          },
+          {
+           "id": "uni-gunkan",
+           "romaji": "Uni",
+           "ja": "うに",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/sea-urchin-sushi.html",
+           "x": true
+          },
+          {
+           "id": "natto-gunkan",
+           "romaji": "Nattō",
+           "ja": "納豆",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/natto-sushi.html",
            "x": true
           }
          ]
@@ -552,6 +692,12 @@
          "en": "Shellfish",
          "ja": "貝",
          "items": [
+          {
+           "id": "kobashira",
+           "romaji": "Kobashira",
+           "ja": "小柱",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/kobashira-tempura.html"
+          },
           {
            "id": "hotate",
            "romaji": "Hotate",
