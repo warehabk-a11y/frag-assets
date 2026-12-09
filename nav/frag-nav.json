@@ -247,6 +247,164 @@
            "url": "https://fragment-of-japan.blogspot.com/2026/10/shoten-zushi-sushi.html"
           }
          ]
+        },
+        {
+         "id": "chirashi-bara",
+         "en": "Chirashi & Bara",
+         "ja": "ちらし・ばら",
+         "items": [
+          {
+           "id": "chirashizushi",
+           "romaji": "Chirashi-zushi",
+           "ja": "ちらし寿司",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/chirashi-zushi-sushi.html"
+          },
+          {
+           "id": "tango-barazushi",
+           "romaji": "Tango-bara-zushi",
+           "ja": "丹後ばらずし",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/tango-bara-zushi-sushi.html"
+          },
+          {
+           "id": "okayama-barazushi",
+           "romaji": "Okayama-bara-zushi",
+           "ja": "岡山ばらずし",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/okayama-bara-zushi-sushi.html"
+          },
+          {
+           "id": "mushizushi",
+           "romaji": "Mushi-zushi",
+           "ja": "蒸し寿司",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/mushi-zushi-sushi.html"
+          },
+          {
+           "id": "myogazushi",
+           "romaji": "Myōga-zushi",
+           "ja": "みょうが寿司",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/myoga-zushi-sushi.html"
+          },
+          {
+           "id": "sawara-no-kokozushi",
+           "romaji": "Sawara-no-kōko-zushi",
+           "ja": "さわらのこうこずし",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/sawara-no-koko-zushi-sushi.html"
+          },
+          {
+           "id": "matsuyamazushi",
+           "romaji": "Matsuyama-zushi",
+           "ja": "松山鮓",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/matsuyama-zushi-sushi.html"
+          },
+          {
+           "id": "kakimaburi",
+           "romaji": "Kakimaburi",
+           "ja": "かきまぶり",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/kakimaburi-sushi.html"
+          },
+          {
+           "id": "sumoji",
+           "romaji": "Sumoji",
+           "ja": "すもじ",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/sumoji-sushi.html"
+          },
+          {
+           "id": "satsuma-sumoji",
+           "romaji": "Satsuma-sumoji",
+           "ja": "さつますもじ",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/satsuma-sumoji-sushi.html"
+          },
+          {
+           "id": "todomese",
+           "romaji": "Todomese",
+           "ja": "とどめせ",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/todomese-sushi.html"
+          },
+          {
+           "id": "gimburozushi",
+           "romaji": "Ginburō-zushi",
+           "ja": "銀ぶろうずし",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/ginburo-zushi-sushi.html"
+          },
+          {
+           "id": "mikanzushi",
+           "romaji": "Mikan-zushi",
+           "ja": "みかんずし",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/mikan-zushi-sushi.html"
+          }
+         ]
+        },
+        {
+         "id": "nare",
+         "en": "Fermented",
+         "ja": "なれ・飯ずし",
+         "items": [
+          {
+           "id": "funazushi",
+           "romaji": "Funa-zushi",
+           "ja": "鮒寿司",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/funa-zushi-sushi.html"
+          },
+          {
+           "id": "sanma-no-narezushi",
+           "romaji": "Sanma-no-nare-zushi",
+           "ja": "さんまのなれずし",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/sanma-no-nare-zushi-sushi.html"
+          },
+          {
+           "id": "izushi",
+           "romaji": "Izushi",
+           "ja": "飯寿司",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/izushi-sushi.html"
+          },
+          {
+           "id": "hatahatazushi",
+           "romaji": "Hatahata-zushi",
+           "ja": "ハタハタずし",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/hatahata-zushi-sushi.html"
+          },
+          {
+           "id": "kaburazushi",
+           "romaji": "Kabura-zushi",
+           "ja": "かぶらずし",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/kabura-zushi-sushi.html"
+          },
+          {
+           "id": "daikonzushi",
+           "romaji": "Daikon-zushi",
+           "ja": "大根ずし",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/daikon-zushi-sushi.html"
+          },
+          {
+           "id": "hinezushi",
+           "romaji": "Hine-zushi",
+           "ja": "ひねずし",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/hine-zushi-sushi.html"
+          },
+          {
+           "id": "nezushi",
+           "romaji": "Ne-zushi",
+           "ja": "ねずし",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/ne-zushi-sushi.html"
+          },
+          {
+           "id": "nishinsushi",
+           "romaji": "Nishin-sushi",
+           "ja": "にしんすし",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/nishin-sushi-sushi.html"
+          },
+          {
+           "id": "naresaba",
+           "romaji": "Naresaba",
+           "ja": "なれさば",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/naresaba-sushi.html"
+          },
+          {
+           "id": "ushoke-no-ayuzushi",
+           "romaji": "Ushō-ke-no-ayu-zushi",
+           "ja": "鵜匠家の鮎鮨",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/usho-ke-no-ayu-zushi-sushi.html"
+          }
+         ]
         }
        ]
       },
