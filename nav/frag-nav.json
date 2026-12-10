@@ -272,6 +272,12 @@
            "url": "https://fragment-of-japan.blogspot.com/2026/12/sea-urchin-sushi.html"
           },
           {
+           "id": "negitoro-gunkan",
+           "romaji": "Negitoro",
+           "ja": "ねぎとろ",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/negitoro-sushi.html"
+          },
+          {
            "id": "natto-gunkan",
            "romaji": "Nattō",
            "ja": "納豆",
@@ -355,11 +361,30 @@
            "x": true
           },
           {
+           "id": "negitoro-gunkan",
+           "romaji": "Negitoro",
+           "ja": "ねぎとろ",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/negitoro-sushi.html",
+           "x": true
+          },
+          {
            "id": "natto-gunkan",
            "romaji": "Nattō",
            "ja": "納豆",
            "url": "https://fragment-of-japan.blogspot.com/2026/12/natto-sushi.html",
            "x": true
+          },
+          {
+           "id": "tekkamaki",
+           "romaji": "Tekka-maki",
+           "ja": "鉄火巻",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/tekka-maki-sushi.html"
+          },
+          {
+           "id": "kappamaki",
+           "romaji": "Kappa-maki",
+           "ja": "かっぱ巻",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/kappa-maki-sushi.html"
           }
          ]
         },
@@ -614,6 +639,12 @@
            "romaji": "Naresaba",
            "ja": "なれさば",
            "url": "https://fragment-of-japan.blogspot.com/2026/12/naresaba-sushi.html"
+          },
+          {
+           "id": "ayu-no-kusarezushi",
+           "romaji": "Ayu-no-kusare-zushi",
+           "ja": "鮎の腐れ鮓",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/ayu-no-kusare-zushi-sushi.html"
           },
           {
            "id": "ushoke-no-ayuzushi",
