@@ -474,6 +474,83 @@
          ]
         },
         {
+         "id": "pressed-boxed",
+         "en": "Pressed & Boxed",
+         "ja": "押し・箱",
+         "items": [
+          {
+           "id": "sanmazushi",
+           "romaji": "Sanma-zushi",
+           "ja": "さんま寿司",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/sanma-zushi-sushi.html",
+           "x": true
+          },
+          {
+           "id": "happazushi",
+           "romaji": "Happa-zushi",
+           "ja": "葉っぱずし",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/happa-zushi-sushi.html",
+           "x": true
+          },
+          {
+           "id": "wasabizushi",
+           "romaji": "Wasabi-zushi",
+           "ja": "わさびずし",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/wasabi-zushi-sushi.html",
+           "x": true
+          }
+         ]
+        },
+        {
+         "id": "sugata",
+         "en": "Whole Fish",
+         "ja": "姿・丸",
+         "items": [
+          {
+           "id": "sanmazushi",
+           "romaji": "Sanma-zushi",
+           "ja": "さんま寿司",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/sanma-zushi-sushi.html"
+          },
+          {
+           "id": "boze-no-sugatazushi",
+           "romaji": "Bōze-no-sugata-zushi",
+           "ja": "ぼうぜの姿寿司",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/boze-no-sugata-zushi-sushi.html"
+          },
+          {
+           "id": "ayuzushi",
+           "romaji": "Ayu-zushi",
+           "ja": "鮎寿司",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/ayu-zushi-sushi.html"
+          },
+          {
+           "id": "kamasuzushi",
+           "romaji": "Kamasu-zushi",
+           "ja": "かます寿司",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/kamasu-zushi-sushi.html"
+          },
+          {
+           "id": "aji-no-maruzushi",
+           "romaji": "Aji-no-maru-zushi",
+           "ja": "あじの丸ずし",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/aji-no-maru-zushi-sushi.html"
+          },
+          {
+           "id": "shirohatazushi",
+           "romaji": "Shirohata-zushi",
+           "ja": "しろはた寿司",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/shirohata-zushi-sushi.html"
+          },
+          {
+           "id": "saba-no-sugatazushi",
+           "romaji": "Saba-no-sugata-zushi",
+           "ja": "さばの姿ずし",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/saba-no-sugata-zushi-sushi.html"
+          }
+         ]
+        },
+        {
          "id": "nare",
          "en": "Fermented",
          "ja": "なれ・飯ずし",
@@ -543,6 +620,61 @@
            "romaji": "Ushō-ke-no-ayu-zushi",
            "ja": "鵜匠家の鮎鮨",
            "url": "https://fragment-of-japan.blogspot.com/2026/12/usho-ke-no-ayu-zushi-sushi.html"
+          }
+         ]
+        },
+        {
+         "id": "leaf",
+         "en": "Leaf",
+         "ja": "葉",
+         "items": [
+          {
+           "id": "sasazushi",
+           "romaji": "Sasa-zushi",
+           "ja": "笹寿司",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/sasa-zushi-sushi.html"
+          },
+          {
+           "id": "kakinohazushi",
+           "romaji": "Kaki-no-ha-zushi",
+           "ja": "柿の葉寿司",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/kaki-no-ha-zushi-sushi.html"
+          },
+          {
+           "id": "kakinohazushi-tottori",
+           "romaji": "Kaki-no-ha-zushi (Chizu)",
+           "ja": "柿の葉寿司（智頭）",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/kaki-no-ha-zushi-chizu-sushi.html"
+          },
+          {
+           "id": "asenohazushi",
+           "romaji": "Ase-no-ha-zushi",
+           "ja": "あせの葉寿司",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/ase-no-ha-zushi-sushi.html"
+          },
+          {
+           "id": "hazushi",
+           "romaji": "Ha-zushi",
+           "ja": "葉ずし",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/ha-zushi-sushi.html"
+          },
+          {
+           "id": "happazushi",
+           "romaji": "Happa-zushi",
+           "ja": "葉っぱずし",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/happa-zushi-sushi.html"
+          },
+          {
+           "id": "hoobazushi",
+           "romaji": "Hōba-zushi",
+           "ja": "朴葉ずし",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/hoba-zushi-sushi.html"
+          },
+          {
+           "id": "wasabizushi",
+           "romaji": "Wasabi-zushi",
+           "ja": "わさびずし",
+           "url": "https://fragment-of-japan.blogspot.com/2026/12/wasabi-zushi-sushi.html"
           }
          ]
         }
